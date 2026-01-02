@@ -9,7 +9,7 @@ The whole setup follows least-privilege and infrastructure-as-code principles.
 ```
 Users
   │
-  │  web.yourdomain.com
+  │  web.software70.com
   ▼
 Cloudflare DNS
   │
@@ -25,7 +25,7 @@ Monitoring Server (Private Subnet)
   └─ Cloudflare Tunnel
             │
             ▼
- monitoring.yourdomain.com (secure access)
+ monitoring.software70.com (secure access)
 
 Ansible Controller (Private Subnet)
   └─ Manages all servers via SSH
