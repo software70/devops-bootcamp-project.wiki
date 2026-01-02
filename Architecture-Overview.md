@@ -1,7 +1,11 @@
 I provisioned a secure AWS infrastructure using Terraform with a custom VPC split into public and private subnets.
+
 The web application runs as a Docker container on a public EC2 instance with an Elastic IP and is accessed via a Cloudflare-managed domain.
+
 Configuration and deployments are handled centrally by an Ansible Controller in the private subnet.
+
 For observability, Node Exporter exposes system metrics from the web server, which are collected by Prometheus and visualized in Grafana on a dedicated monitoring server.
+
 Grafana is not publicly exposed and is accessed securely through a Cloudflare Tunnel.
 The entire setup is documented and published using GitHub Pages.
 
