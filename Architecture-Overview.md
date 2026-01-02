@@ -20,8 +20,8 @@ Web Server (Public Subnet)
             ▲
             │
 Monitoring Server (Private Subnet)
-  ├─ Prometheus (9090)
-  ├─ Grafana (3000)
+  ├─ Prometheus (Port 9090)
+  ├─ Grafana (Port 3000)
   └─ Cloudflare Tunnel
             │
             ▼
