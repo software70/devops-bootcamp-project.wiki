@@ -1,10 +1,9 @@
-I built a secure AWS architecture using Terraform and Ansible. 
-Web apps runs in a public subnet and is containerized with Docker. 
-Configuration is handled centrally by an Ansible controller in a private subnet. 
-Monitoring is done using Prometheus and Grafana, with metrics collected via Node Exporter. 
-Grafana is securely exposed using Cloudflare Tunnel without any public IPs. 
-The whole setup follows least-privilege and infrastructure-as-code principles.
-
+I provisioned a secure AWS infrastructure using Terraform with a custom VPC split into public and private subnets.
+The web application runs as a Docker container on a public EC2 instance with an Elastic IP and is accessed via a Cloudflare-managed domain.
+Configuration and deployments are handled centrally by an Ansible Controller in the private subnet.
+For observability, Node Exporter exposes system metrics from the web server, which are collected by Prometheus and visualized in Grafana on a dedicated monitoring server.
+Grafana is not publicly exposed and is accessed securely through a Cloudflare Tunnel.
+The entire setup is documented and published using GitHub Pages.
 
 ```
 Users
