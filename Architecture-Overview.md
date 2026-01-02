@@ -18,7 +18,7 @@ Web Server (Public Subnet)
   ├─ Docker Web App (Port 80)
   └─ Node Exporter (Port 9100)
             ▲
-            │ metrics
+            │
 Monitoring Server (Private Subnet)
   ├─ Prometheus (9090)
   ├─ Grafana (3000)
